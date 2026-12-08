@@ -12,3 +12,8 @@ Author: ณัฐกร รุ่งฟ้า
 My personal quote: มีเงินก็ต้องใช้
 Don't wait for something outside of yourself to make your dream comes true.
 Semester 2/2569
+
+Author: นฤเศรษฐ์ อภิลักขิตพงศ์
+My personal quote: Sleep eat well.
+Don't wait for something outside of yourself to make your dream comes true.
+Semester 2/2569
